@@ -1,17 +1,28 @@
 # Hi, I'm Vishnu
 
-I studied Computer Science and Business Systems at VTU. I’m interested in how software can solve everyday problems, from scheduling classes to managing computer memory.
+**Aspiring software engineer · Computer Science and Business Systems, VTU**
 
-## Selected work
+I enjoy working on practical problems, from finding time for a missed class to choosing a free block of memory. I’m building my skills in C, data structures and web development.
 
-**Smart Class Management System** · Team project  
-When a teacher was on leave, a class period could go unused. My team and I designed a system to identify a previously missed lesson and reschedule it in the available slot.
+## Smart Class Management System
 
-**Operating systems in C**
+When a teacher was absent, a class period could go unused while students still had missed lessons to cover. My team and I designed a system to match a missed lesson with an available class period.
 
-- [Banker’s algorithm](https://github.com/Vishnu-arc3536/NAME/blob/main/oslab05.c) — Check whether processes can finish safely with the available resources.
-- [Memory allocation](https://github.com/Vishnu-arc3536/NAME/blob/main/oslab06.c) — Explore how first fit, best fit and worst fit choose a block of memory.
+## Explore my C projects
 
-## What I’m learning
+| Project | What you can try |
+| --- | --- |
+| [Operating systems lab](https://github.com/Vishnu-arc3536/NAME#readme) | Compare three memory allocation strategies using the same 150-unit request. |
+| [String replacement](https://github.com/Vishnu-arc3536/BLAHHHH#readme) | Run eight examples covering repeated matches, deletion and invalid input. |
 
-I’m practising data structures and algorithms in C and learning web development. My goal is to work as a software engineer building applications that people use in their daily routines.
+### Read the source
+
+[Banker’s safety algorithm](https://github.com/Vishnu-arc3536/NAME/blob/main/oslab05.c) · [Memory allocation simulator](https://github.com/Vishnu-arc3536/NAME/blob/main/oslab06.c) · [String replacement](https://github.com/Vishnu-arc3536/BLAHHHH/blob/main/string_replace.c)
+
+## Skills and goals
+
+- **Programming** — C, arrays, strings and functions
+- **Computer science** — Resource allocation, memory management and algorithm practice
+- **Teamwork** — Designing a scheduling solution around a classroom problem
+
+My next goal is to build a web application that makes everyday scheduling easier.
