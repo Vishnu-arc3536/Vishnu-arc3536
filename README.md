@@ -4,6 +4,14 @@
 
 I enjoy working on practical problems, from finding time for a missed class to choosing a free block of memory. I’m building my skills in C, data structures and web development.
 
+## Featured project · [StockDesk](https://github.com/Vishnu-arc3536/stockdesk)
+
+**Python · SQLite · PyQt5**
+
+An AI-assisted desktop app for a small shop. Record sales, spot low stock and export a CSV ledger. Each sale updates inventory and history in one transaction. The repository includes 11 automated tests and a disposable demo shop.
+
+[View screenshots and run the demo](https://github.com/Vishnu-arc3536/stockdesk#readme)
+
 ## Smart Class Management System
 
 When a teacher was absent, a class period could go unused while students still had missed lessons to cover. My team and I designed a system to match a missed lesson with an available class period.
