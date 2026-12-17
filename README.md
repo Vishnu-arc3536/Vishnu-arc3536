@@ -8,6 +8,13 @@ I enjoy working on practical problems, from finding time for a missed class to c
 
 When a teacher was absent, a class period could go unused while students still had missed lessons to cover. My team and I designed a system to match a missed lesson with an available class period.
 
+## Browser projects
+
+These AI-assisted demos run locally with HTML, CSS and JavaScript. Both include sample data, one-step undo and automated tests.
+
+- **[Makeup Class Planner](https://github.com/Vishnu-arc3536/makeup-class-planner)** — Try booking the same class twice to see alternative periods. This is an independent demo inspired by the team project above.
+- **[Student Expense Tracker](https://github.com/Vishnu-arc3536/student-expense-tracker)** — Record expenses in rupees and compare spending by category and month.
+
 ## Explore my C projects
 
 | Project | What you can try |
@@ -17,7 +24,7 @@ When a teacher was absent, a class period could go unused while students still h
 
 ### Read the source
 
-[Banker’s safety algorithm](https://github.com/Vishnu-arc3536/NAME/blob/main/oslab05.c) · [Memory allocation simulator](https://github.com/Vishnu-arc3536/NAME/blob/main/oslab06.c) · [String replacement](https://github.com/Vishnu-arc3536/BLAHHHH/blob/main/string_replace.c)
+[Banker’s safety algorithm](https://github.com/Vishnu-arc3536/operating-systems-lab-c/blob/main/oslab05.c) · [Memory allocation simulator](https://github.com/Vishnu-arc3536/operating-systems-lab-c/blob/main/oslab06.c) · [String replacement](https://github.com/Vishnu-arc3536/string-algorithms-c/blob/main/string_replace.c)
 
 ## Skills and goals
 
@@ -25,4 +32,4 @@ When a teacher was absent, a class period could go unused while students still h
 - **Computer science** — Resource allocation, memory management and algorithm practice
 - **Teamwork** — Designing a scheduling solution around a classroom problem
 
-My next goal is to build a web application that makes everyday scheduling easier.
+I’m interested in making scheduling tools easier to use and learning how to test them.
