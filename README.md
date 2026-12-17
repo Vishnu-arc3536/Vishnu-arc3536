@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Vishnu
 
-<!--
-**Vishnu-arc3536/Vishnu-arc3536** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I studied Computer Science and Business Systems at VTU. I’m interested in how software can solve everyday problems, from scheduling classes to managing computer memory.
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Smart Class Management System** · Team project  
+When a teacher was on leave, a class period could go unused. My team and I designed a system to identify a previously missed lesson and reschedule it in the available slot.
+
+**Operating systems in C**
+
+- [Banker’s algorithm](https://github.com/Vishnu-arc3536/NAME/blob/main/oslab05.c) — Check whether processes can finish safely with the available resources.
+- [Memory allocation](https://github.com/Vishnu-arc3536/NAME/blob/main/oslab06.c) — Explore how first fit, best fit and worst fit choose a block of memory.
+
+## What I’m learning
+
+I’m practising data structures and algorithms in C and learning web development. My goal is to work as a software engineer building applications that people use in their daily routines.
