@@ -19,8 +19,8 @@ These AI-assisted demos run locally with HTML, CSS and JavaScript. Both include 
 
 | Project | What you can try |
 | --- | --- |
-| [Operating systems lab](https://github.com/Vishnu-arc3536/NAME#readme) | Compare three memory allocation strategies using the same 150-unit request. |
-| [String replacement](https://github.com/Vishnu-arc3536/BLAHHHH#readme) | Run eight examples covering repeated matches, deletion and invalid input. |
+| [Operating systems lab](https://github.com/Vishnu-arc3536/operating-systems-lab-c#readme) | Compare three memory allocation strategies using the same 150-unit request. |
+| [String replacement](https://github.com/Vishnu-arc3536/string-algorithms-c#readme) | Run eight examples covering repeated matches, deletion and invalid input. |
 
 ### Read the source
 
